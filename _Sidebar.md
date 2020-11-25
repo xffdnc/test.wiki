@@ -1,1 +1,1 @@
-[Home](https://github.com/xffdnc/test/wiki/)
+[Home](#Home)
